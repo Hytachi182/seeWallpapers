@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Tidepool Dawn** (`tidepool-dawn`): new rocky tide pool at sunrise in cross-section, with waving anemones, starfish, urchins, a hermit crab and a crab, darting shrimp, schools of fish, rising bubbles and kelp, a tide that rises and falls against barnacled rock, light ripples, sunbeams and gulls. Adjustable speed, tide height, sea life, time of day and light ripples. Entirely offline.
+- **Origami Meadow** (`origami-meadow`): new papercraft landscape with five creased paper hills in parallax, origami cranes and butterflies, a paper fox and deer, swaying tulips, a paper boat on a river of paper waves and falling paper petals. Adjustable speed, season, number of cranes, parallax depth and petals. Entirely offline.
+
 ## 1.20.0 - 2026-11-25
 
 <!-- generated-release:start -->

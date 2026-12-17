@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "tidepool-dawn",
+  "name": "Tidepool Dawn",
+  "description": "A rocky tide pool at sunrise, seen in cross-section. Anemones wave their tentacles, starfish and urchins rest on the sand, a hermit crab and a crab wander the floor, shrimp dart, schools of small fish swim past and bubbles rise through drifting kelp. The tide slowly rises and falls against the barnacled rock, light ripples across the sand and gulls cross a sky that brightens from dawn to morning. Adjustable speed, tide, amount of sea life, time of day and light ripples. Code-drawn, entirely offline.",
+  "author": "seeWallpaper",
+  "version": "1.0.0",
+  "category": "Nature",
+  "engine": "web",
+  "entry": "index.html",
+  "preview": "preview.jpg",
+  "performance": "medium",
+  "settings": [
+    {"id":"speed","type":"slider","label":"Animation speed (0 freezes)","min":0,"max":2,"step":0.1,"default":1},
+    {"id":"tide","type":"slider","label":"Tide height","min":0,"max":2,"step":0.1,"default":1},
+    {"id":"life","type":"slider","label":"Sea life","min":0,"max":2,"step":0.1,"default":1},
+    {"id":"tod","type":"slider","label":"Time of day (dawn to morning)","min":0,"max":1,"step":0.05,"default":0.45},
+    {"id":"caustics","type":"boolean","label":"Light ripples and sunbeams","default":true}
+  ]
+}

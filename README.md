@@ -178,6 +178,10 @@ Also included: **Moonlit Dunes**, **Firefly Grove**, **Spectral Forge**, **Digit
 
 **Harvest Hollow** is a cozy self-playing pixel farm: a farmer tills, sows, waters and harvests carrots, sunflowers and pumpkins, ships them for coins, sleeps through the night and fishes on the frozen pond in winter as the seasons turn. [Theme details](docs/harvest-hollow.md).
 
+**Tidepool Dawn** is a rocky tide pool at sunrise in cross-section: anemones wave, starfish and urchins rest on the sand, a hermit crab and a crab wander, shrimp dart, small fish school past and the tide slowly rises and falls. [Theme details](docs/tidepool-dawn.md).
+
+**Origami Meadow** is a landscape of folded paper: creased hills in parallax, origami cranes and butterflies, a paper fox and deer, swaying tulips and a paper boat on a river, in four paper seasons. [Theme details](docs/origami-meadow.md).
+
 **Emberwatch Knight** features an articulated armored knight patrolling a twilight castle terrace, raising a shield and practicing sword movements, with a flowing teal cape, torches, mist and embers. [Theme details](docs/emberwatch-knight.md).
 
 **Hollow Lantern** is an original Halloween manor scene with a floating cloth ghost, wing-beating bats, flickering jack-o-lanterns, drifting ground mist and autumn leaves. [Theme details](docs/hollow-lantern.md).
