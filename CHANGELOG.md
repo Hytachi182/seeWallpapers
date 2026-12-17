@@ -2,6 +2,28 @@
 
 ## Unreleased
 
+## 1.21.0 - 2026-12-17
+
+<!-- generated-release:start -->
+### Changes since v1.20.0
+
+Built-in catalogue: **81 wallpapers**.
+
+#### New wallpapers
+
+- **Origami Meadow** (`origami-meadow`): A meadow made entirely of folded and cut paper. Creased paper hills in five layers cast soft shadows on each other and drift in gentle parallax, origami cranes beat their folded wings across a sky with a turning paper sun, butterflies flutter over swaying paper tulips that open and close, a paper fox and a deer walk the hills and a paper boat floats down a river of scrolling paper waves while paper petals fall. Adjustable speed, season (spring, summer, autumn, winter), number of cranes, parallax depth and falling petals. Code-drawn, entirely offline.
+- **Tidepool Dawn** (`tidepool-dawn`): A rocky tide pool at sunrise, seen in cross-section. Anemones wave their tentacles, starfish and urchins rest on the sand, a hermit crab and a crab wander the floor, shrimp dart, schools of small fish swim past and bubbles rise through drifting kelp. The tide slowly rises and falls against the barnacled rock, light ripples across the sand and gulls cross a sky that brightens from dawn to morning. Adjustable speed, tide, amount of sea life, time of day and light ripples. Code-drawn, entirely offline.
+
+#### Development changes
+
+- feat: add Tidepool Dawn and Origami Meadow wallpapers
+
+[Full comparison](https://github.com/Hytachi182/seeWallpapers/compare/v1.20.0...v1.21.0)
+<!-- generated-release:end -->
+
+- **Tidepool Dawn** (`tidepool-dawn`): new rocky tide pool at sunrise in cross-section, with waving anemones, starfish, urchins, a hermit crab and a crab, darting shrimp, schools of fish, rising bubbles and kelp, a tide that rises and falls against barnacled rock, light ripples, sunbeams and gulls. Adjustable speed, tide height, sea life, time of day and light ripples. Entirely offline.
+- **Origami Meadow** (`origami-meadow`): new papercraft landscape with five creased paper hills in parallax, origami cranes and butterflies, a paper fox and deer, swaying tulips, a paper boat on a river of paper waves and falling paper petals. Adjustable speed, season, number of cranes, parallax depth and petals. Entirely offline.
+
 ## 1.20.0 - 2026-11-25
 
 <!-- generated-release:start -->
