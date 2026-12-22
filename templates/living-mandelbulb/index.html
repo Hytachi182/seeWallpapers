@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Living Mandelbulb</title>
+  <style>
+    :root { color-scheme: dark; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #05070f; }
+    canvas { display: block; width: 100%; height: 100%; }
+    [hidden] { display: none !important; }
+    #fallback { position: fixed; inset: 0; background: #05070f; }
+    #fallback img { width: 100%; height: 100%; object-fit: cover; }
+    #fallback p { position: absolute; left: 0; right: 0; bottom: 6vh; margin: 0; padding: 0 24px; text-align: center; color: #dbe9f7; font: 16px 'Segoe UI', sans-serif; text-shadow: 0 1px 6px #000; }
+  </style>
+</head>
+<body>
+  <canvas role="img" aria-label="A three-dimensional Mandelbulb fractal slowly breathing and folding in soft light while the camera circles it"></canvas>
+  <div id="fallback" hidden><img src="preview.jpg" alt="Living Mandelbulb static preview"><p>WebGL 2 is unavailable. Enable graphics acceleration to animate this wallpaper.</p></div>
+  <script id="fragment" type="x-shader/x-fragment">#version 300 es
+precision highp float;
+uniform vec2 resolution, twist;
+uniform vec3 eye, seed;
+uniform mat3 view;
+uniform float blend, flow, glow, drift;
+const float power = 8.;
+uniform int palette;
+out vec4 color;
+
+vec4 trap;
+float hash(vec2 p) { vec3 q = fract(vec3(p.xyx) * .1031); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }
+vec3 tint(float t) {
+  if (palette == 0) return .52 + .48 * cos(6.2831853 * (t * .8 + vec3(.02, .22, .42)));
+  if (palette == 1) return mix(vec3(.95, .30, .10), vec3(1., .80, .38), .5 + .5 * cos(6.2831853 * t));
+  if (palette == 2) return mix(vec3(.08, .62, .52), vec3(.72, .96, .56), .5 + .5 * cos(6.2831853 * t));
+  return mix(vec3(.46, .26, .96), vec3(.98, .42, .72), .5 + .5 * cos(6.2831853 * t));
+}
+vec3 backdrop() { return palette == 0 ? vec3(.035, .06, .12) : palette == 1 ? vec3(.11, .035, .04) : palette == 2 ? vec3(.015, .075, .085) : vec3(.07, .03, .13); }
+
+// Distance estimate for z -> z^8 + c, where c slides between the point itself (the classic bulb)
+// and a wandering seed (its Julia relatives), recording how close the orbit passes to the axes and origin.
+float bulb(vec3 p) {
+  vec3 z = p;
+  vec3 c = mix(p, seed, blend);
+  float dr = 1., r = length(z);
+  trap = vec4(abs(z), r);
+  for (int i = 0; i < 8; i++) {
+    if (r > 2.) break;
+    float th = acos(clamp(z.y / max(r, 1e-6), -1., 1.)) * power + twist.x, ph = atan(z.z, z.x) * power + twist.y;
+    float rp = pow(r, power - 1.);
+    dr = rp * power * dr + 1. - blend;
+    z = rp * r * vec3(sin(th) * cos(ph), cos(th), sin(th) * sin(ph)) + c;
+    r = length(z);
+    trap = min(trap, vec4(abs(z), r));
+  }
+  return .5 * log(max(r, 1e-6)) * r / dr;
+}
+float shadow(vec3 p, vec3 l) {
+  float s = 1., t = .012;
+  for (int i = 0; i < 24; i++) {
+    float d = bulb(p + l * t);
+    s = min(s, 14. * d / t);
+    t += clamp(d, .008, .12);
+    if (s < .01 || t > 1.6) break;
+  }
+  return clamp(s, 0., 1.);
+}
+void main() {
+  vec2 uv = (gl_FragCoord.xy - .5 * resolution) / min(resolution.x, resolution.y);
+  vec3 rd = view * normalize(vec3(uv, 1.25)), key = view * normalize(vec3(-.62, .62, -.55)), back = backdrop();
+  vec3 col = back * (1.15 - .9 * min(length(uv), 1.2)) * .7;
+
+  // Slow motes of light in three parallax layers.
+  for (int k = 1; k <= 3; k++) {
+    float f = float(k);
+    vec2 g = uv * (5. + 4. * f) + vec2(drift * .10 / f, drift * .16 / f), id = floor(g);
+    vec2 o = vec2(hash(id + f * 17.), hash(id + f * 31. + 5.)) * .7 + .15;
+    float on = step(.72, hash(id + f * 53.));
+    col += tint(hash(id + f)) * on * glow * .6 * exp(-dot(fract(g) - o, fract(g) - o) * 420.) * (.6 + .4 * sin(drift + 6.28 * o.x));
+  }
+
+  float b = dot(eye, rd), h = b * b - dot(eye, eye) + 1.6, nearest = 1e3, halo = smoothstep(0., 1.1, h);
+  bool hit = false;
+  float t = 0., px = .9 / min(resolution.x, resolution.y);
+  if (h > 0.) {
+    h = sqrt(h);
+    t = max(0., -b - h);
+    float far = -b + h;
+    for (int i = 0; i < 120; i++) {
+      float d = bulb(eye + rd * t);
+      nearest = min(nearest, d / t);
+      if (d < px * t) { hit = true; break; }
+      t += d * .92;
+      if (t > far) break;
+    }
+  }
+  if (hit) {
+    vec3 p = eye + rd * t;
+    vec4 tr = trap;
+    float e = max(px * t, 2e-4);
+    vec2 k = vec2(1, -1);
+    vec3 n = normalize(k.xyy * bulb(p + k.xyy * e) + k.yyx * bulb(p + k.yyx * e) + k.yxy * bulb(p + k.yxy * e) + k.xxx * bulb(p + k.xxx * e));
+    float ao = 0., w = 1.;
+    for (int i = 1; i <= 4; i++) { float s = .02 * float(i * i); ao += w * max(0., s - bulb(p + n * s)) / s; w *= .6; }
+    ao = clamp(1. - .55 * ao, 0., 1.) * clamp(.25 + 1.1 * tr.w, 0., 1.);
+    vec3 skin = mix(tint(flow + tr.w * .8), tint(flow + .35 + tr.y * 1.), .45);
+    skin = mix(skin, vec3(1., .93, .82), .16 * smoothstep(.05, .3, tr.x));
+    float dif = max(0., dot(n, key)), sh = dif > 0. ? shadow(p + n * e * 3., key) : 0.;
+    float rim = pow(1. - max(0., dot(n, -rd)), 3.), fill = .5 + .5 * n.y;
+    float spec = pow(max(0., dot(n, normalize(key - rd))), 48.);
+    skin = mix(vec3(dot(skin, vec3(.3, .59, .11))), skin, 1.35);
+    vec3 lit = max(skin, .02) * (dif * sh * vec3(1.9, 1.7, 1.45) + ao * (.30 * fill + .12) * (back * 6. + .7));
+    lit += spec * sh * vec3(1., .92, .8) * .7 + rim * ao * tint(flow + .6) * .55 * (.4 + .6 * glow);
+    // Light held inside the deepest folds.
+    lit += tint(flow + .15) * glow * .55 * pow(clamp(1. - tr.w * 1.25, 0., 1.), 2.);
+    col = mix(col, lit, exp(-.06 * t));
+  } else {
+    col += tint(flow + .6) * glow * halo * (.34 * exp(-nearest * 38.) + .16 * exp(-nearest * 9.));
+  }
+  col = 1. - exp(-col * 1.45);
+  col = pow(col, vec3(.88));
+  vec2 v = gl_FragCoord.xy / resolution - .5;
+  col *= 1. - .6 * dot(v, v);
+  col += (hash(gl_FragCoord.xy) - .5) / 255.;
+  color = vec4(col, 1.);
+}
+</script>
+  <script src="scene.js"></script>
+</body>
+</html>

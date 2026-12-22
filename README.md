@@ -182,6 +182,10 @@ Also included: **Moonlit Dunes**, **Firefly Grove**, **Spectral Forge**, **Digit
 
 **Origami Meadow** is a landscape of folded paper: creased hills in parallax, origami cranes and butterflies, a paper fox and deer, swaying tulips and a paper boat on a river, in four paper seasons. [Theme details](docs/origami-meadow.md).
 
+**Mandelbrot Abyss** is a continuous dive into the Mandelbrot set: spirals, seahorse tails, elephant trunks and branching lightning unfold one inside another as the view zooms hundreds of billions of times deeper. [Theme details](docs/mandelbrot-abyss.md).
+
+**Living Mandelbulb** is a three-dimensional fractal that twists, folds and unfolds in soft light while the camera slowly circles it. [Theme details](docs/living-mandelbulb.md).
+
 **Emberwatch Knight** features an articulated armored knight patrolling a twilight castle terrace, raising a shield and practicing sword movements, with a flowing teal cape, torches, mist and embers. [Theme details](docs/emberwatch-knight.md).
 
 **Hollow Lantern** is an original Halloween manor scene with a floating cloth ghost, wing-beating bats, flickering jack-o-lanterns, drifting ground mist and autumn leaves. [Theme details](docs/hollow-lantern.md).

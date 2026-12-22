@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Mandelbrot Abyss** (`mandelbrot-abyss`): new continuous deep zoom into the Mandelbrot set, computed live on the graphics card down to details hundreds of billions of times smaller than the whole figure, touring seahorse tails, a double spiral, elephant trunks and branching lightning. Adjustable speed, destination, palette, rotation, filament glow and render detail. Entirely offline.
+- **Living Mandelbulb** (`living-mandelbulb`): new ray-marched 3D Mandelbulb that twists, folds and unfolds in soft light while the camera circles it, with glowing folds and drifting motes. Adjustable speed, morphing, camera distance, palette, glow and render detail. Entirely offline.
+
 ## 1.21.0 - 2026-12-17
 
 <!-- generated-release:start -->
