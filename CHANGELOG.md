@@ -2,6 +2,28 @@
 
 ## Unreleased
 
+## 1.22.0 - 2026-12-22
+
+<!-- generated-release:start -->
+### Changes since v1.21.0
+
+Built-in catalogue: **83 wallpapers**.
+
+#### New wallpapers
+
+- **Living Mandelbulb** (`living-mandelbulb`): A three-dimensional Mandelbulb fractal that breathes. Its folds twist and slide so petals, craters and spires grow out of one another, while the camera circles slowly and drifts closer to the surface. Ray-marched light with soft shadows brings out every ridge, warm light glows inside the deepest folds and motes float in the background. Adjustable speed, morphing, camera distance, palette, glow and render detail. Code-drawn, entirely offline.
+- **Mandelbrot Abyss** (`mandelbrot-abyss`): A continuous dive into the Mandelbrot set, from the whole figure down to details hundreds of billions of times smaller. Seahorse tails, double spirals, elephant trunks and branching lightning unfold one inside another, carved by a soft directional light and washed by slowly flowing colour. Each dive ends in the dark and the next one begins at another place. The deep zoom is computed live on the graphics card. Adjustable speed, destination, palette, rotation, glow and render detail. Code-drawn, entirely offline.
+
+#### Development changes
+
+- feat: add Mandelbrot Abyss and Living Mandelbulb wallpapers
+
+[Full comparison](https://github.com/Hytachi182/seeWallpapers/compare/v1.21.0...v1.22.0)
+<!-- generated-release:end -->
+
+- **Mandelbrot Abyss** (`mandelbrot-abyss`): new continuous deep zoom into the Mandelbrot set, computed live on the graphics card down to details hundreds of billions of times smaller than the whole figure, touring seahorse tails, a double spiral, elephant trunks and branching lightning. Adjustable speed, destination, palette, rotation, filament glow and render detail. Entirely offline.
+- **Living Mandelbulb** (`living-mandelbulb`): new ray-marched 3D Mandelbulb that twists, folds and unfolds in soft light while the camera circles it, with glowing folds and drifting motes. Adjustable speed, morphing, camera distance, palette, glow and render detail. Entirely offline.
+
 ## 1.21.0 - 2026-12-17
 
 <!-- generated-release:start -->

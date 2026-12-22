@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "living-mandelbulb",
+  "name": "Living Mandelbulb",
+  "description": "A three-dimensional Mandelbulb fractal that breathes. Its folds twist and slide so petals, craters and spires grow out of one another, while the camera circles slowly and drifts closer to the surface. Ray-marched light with soft shadows brings out every ridge, warm light glows inside the deepest folds and motes float in the background. Adjustable speed, morphing, camera distance, palette, glow and render detail. Code-drawn, entirely offline.",
+  "author": "seeWallpaper",
+  "version": "1.0.0",
+  "category": "Tech",
+  "engine": "web",
+  "entry": "index.html",
+  "preview": "preview.jpg",
+  "performance": "high",
+  "settings": [
+    {"id":"speed","type":"slider","label":"Animation speed (0 freezes)","min":0,"max":2,"step":0.1,"default":1},
+    {"id":"morph","type":"slider","label":"Morphing (0 keeps the shape still)","min":0,"max":2,"step":0.1,"default":1},
+    {"id":"distance","type":"slider","label":"Camera distance","min":0.7,"max":1.6,"step":0.05,"default":1},
+    {"id":"palette","type":"slider","label":"Palette (0 opal, 1 ember, 2 jade, 3 amethyst)","min":0,"max":3,"step":1,"default":0},
+    {"id":"glow","type":"slider","label":"Inner glow and motes","min":0,"max":2,"step":0.1,"default":1},
+    {"id":"detail","type":"slider","label":"Render detail (lower is lighter on the graphics card)","min":0.4,"max":1,"step":0.05,"default":0.7}
+  ]
+}

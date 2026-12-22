@@ -35,7 +35,7 @@
 **System metrics (unreleased):** open a scene's **Customize** window and enable **System metrics**. Choose CPU, RAM, uptime, power and computer name, then adjust position, values/gauges/history graphs, color, size, panel opacity and edge spacing. Changes appear in the preview and on displays already using that scene, and are saved per scene. Theme-specific widgets retain their own controls. Network, disk, GPU and temperature collectors are not included yet.
 
 <!-- release-info:start -->
-Source version: **1.21.0**. Download buttons follow the latest published stable release. A newer source version becomes available for download only after its Windows packages are published.
+Source version: **1.22.0**. Download buttons follow the latest published stable release. A newer source version becomes available for download only after its Windows packages are published.
 <!-- release-info:end -->
 
 The download buttons always point to the **latest stable release**, with no GitHub account required. Find all versions and their checksums in [Releases](https://github.com/Hytachi182/seeWallpapers/releases).
@@ -91,7 +91,7 @@ Three-monitor functional tests can be run with `build/test-multi-display-functio
 ## The scenes
 
 <!-- template-summary:start -->
-**81 wallpapers are included.** Browse the [complete catalogue](docs/template-catalogue.md) for scene names, previews, creators, and versions.
+**83 wallpapers are included.** Browse the [complete catalogue](docs/template-catalogue.md) for scene names, previews, creators, and versions.
 <!-- template-summary:end -->
 
 **New Anime collection:** five original scenes with adjustable energy color, animation speed, and atmosphere intensity. They work offline and can be assigned independently to your displays.
@@ -181,6 +181,10 @@ Also included: **Moonlit Dunes**, **Firefly Grove**, **Spectral Forge**, **Digit
 **Tidepool Dawn** is a rocky tide pool at sunrise in cross-section: anemones wave, starfish and urchins rest on the sand, a hermit crab and a crab wander, shrimp dart, small fish school past and the tide slowly rises and falls. [Theme details](docs/tidepool-dawn.md).
 
 **Origami Meadow** is a landscape of folded paper: creased hills in parallax, origami cranes and butterflies, a paper fox and deer, swaying tulips and a paper boat on a river, in four paper seasons. [Theme details](docs/origami-meadow.md).
+
+**Mandelbrot Abyss** is a continuous dive into the Mandelbrot set: spirals, seahorse tails, elephant trunks and branching lightning unfold one inside another as the view zooms hundreds of billions of times deeper. [Theme details](docs/mandelbrot-abyss.md).
+
+**Living Mandelbulb** is a three-dimensional fractal that twists, folds and unfolds in soft light while the camera slowly circles it. [Theme details](docs/living-mandelbulb.md).
 
 **Emberwatch Knight** features an articulated armored knight patrolling a twilight castle terrace, raising a shield and practicing sword movements, with a flowing teal cape, torches, mist and embers. [Theme details](docs/emberwatch-knight.md).
 

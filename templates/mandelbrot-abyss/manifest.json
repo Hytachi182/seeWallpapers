@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "mandelbrot-abyss",
+  "name": "Mandelbrot Abyss",
+  "description": "A continuous dive into the Mandelbrot set, from the whole figure down to details hundreds of billions of times smaller. Seahorse tails, double spirals, elephant trunks and branching lightning unfold one inside another, carved by a soft directional light and washed by slowly flowing colour. Each dive ends in the dark and the next one begins at another place. The deep zoom is computed live on the graphics card. Adjustable speed, destination, palette, rotation, glow and render detail. Code-drawn, entirely offline.",
+  "author": "seeWallpaper",
+  "version": "1.0.0",
+  "category": "Space",
+  "engine": "web",
+  "entry": "index.html",
+  "preview": "preview.jpg",
+  "performance": "high",
+  "settings": [
+    {"id":"speed","type":"slider","label":"Animation speed (0 freezes)","min":0,"max":2,"step":0.1,"default":1},
+    {"id":"destination","type":"slider","label":"Destination (0 tour, 1 seahorse, 2 double spiral, 3 elephant, 4 lightning)","min":0,"max":4,"step":1,"default":0},
+    {"id":"palette","type":"slider","label":"Palette (0 twilight, 1 ember, 2 lagoon, 3 orchid, 4 ice and gold)","min":0,"max":4,"step":1,"default":0},
+    {"id":"spin","type":"slider","label":"Rotation (0 is still)","min":0,"max":2,"step":0.1,"default":1},
+    {"id":"glow","type":"slider","label":"Filament glow","min":0,"max":2,"step":0.1,"default":1},
+    {"id":"detail","type":"slider","label":"Render detail (lower is lighter on the graphics card)","min":0.4,"max":1,"step":0.05,"default":0.75}
+  ]
+}
