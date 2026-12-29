@@ -1,15 +1,14 @@
 {
-  "version": "1.22.0",
-  "tag": "v1.22.0",
-  "base_tag": "v1.21.0",
+  "version": "1.23.0",
+  "tag": "v1.23.0",
+  "base_tag": "v1.22.0",
   "release_required": true,
-  "template_count": 83,
+  "template_count": 84,
   "added": [
-    "living-mandelbulb",
-    "mandelbrot-abyss"
+    "ink-mountains"
   ],
   "updated": [],
   "removed": [],
-  "source_commit": "0274e442906964c1033d7876581cdb5c652e6025",
-  "title": "Release seeWallpaper 1.22.0"
+  "source_commit": "fdb3e3d207ae136bfe3873816411371c0cf85933",
+  "title": "Release seeWallpaper 1.23.0"
 }
