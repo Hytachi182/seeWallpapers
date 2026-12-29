@@ -2,6 +2,26 @@
 
 ## Unreleased
 
+## 1.23.0 - 2026-12-29
+
+<!-- generated-release:start -->
+### Changes since v1.22.0
+
+Built-in catalogue: **84 wallpapers**.
+
+#### New wallpapers
+
+- **Ink Mountains** (`ink-mountains`): An ink wash landscape that paints itself on rice paper. Brush strokes bring up misty mountains, an old tree, a pavilion, a drifting boat and a flight of cranes; the ink bleeds, dries, then dissolves into mist before a new landscape begins. Adjustable speed, season, mist and paper, including a moonlit night. Code-drawn, entirely offline.
+
+#### Development changes
+
+- feat: add Ink Mountains wallpaper
+
+[Full comparison](https://github.com/Hytachi182/seeWallpapers/compare/v1.22.0...v1.23.0)
+<!-- generated-release:end -->
+
+- **Ink Mountains** (`ink-mountains`): new ink wash landscape that paints itself on rice paper, with misty mountains, an old tree, a drifting boat and cranes, then dissolves before a new one begins. Four seasons, four papers including a moonlit night, adjustable mist and speed. Code-drawn, entirely offline.
+
 ## 1.22.0 - 2026-12-22
 
 <!-- generated-release:start -->

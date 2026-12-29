@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ink Mountains</title>
+  <style>
+    :root { color-scheme: light; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #ece4d2; }
+    canvas { display: block; width: 100%; height: 100%; }
+    #fallback { position: fixed; inset: 0; display: grid; place-items: center; color: #3a3630; font: 18px system-ui, sans-serif; }
+    #fallback[hidden] { display: none; }
+  </style>
+</head>
+<body>
+  <canvas role="img" aria-label="An ink wash landscape painting itself on rice paper: misty mountains, an old tree, a small boat and cranes"></canvas>
+  <div id="fallback" hidden>This wallpaper needs WebGL 2.</div>
+  <script src="scene.js"></script>
+</body>
+</html>
