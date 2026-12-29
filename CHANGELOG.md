@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Ink Mountains** (`ink-mountains`): new ink wash landscape that paints itself on rice paper, with misty mountains, an old tree, a drifting boat and cranes, then dissolves before a new one begins. Four seasons, four papers including a moonlit night, adjustable mist and speed. Code-drawn, entirely offline.
+
 ## 1.22.0 - 2026-12-22
 
 <!-- generated-release:start -->

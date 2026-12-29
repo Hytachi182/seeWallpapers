@@ -186,6 +186,8 @@ Also included: **Moonlit Dunes**, **Firefly Grove**, **Spectral Forge**, **Digit
 
 **Living Mandelbulb** is a three-dimensional fractal that twists, folds and unfolds in soft light while the camera slowly circles it. [Theme details](docs/living-mandelbulb.md).
 
+**Ink Mountains** is an ink wash landscape that paints itself on rice paper: misty mountains, an old tree, a drifting boat and cranes appear stroke by stroke, then dissolve before a new landscape begins. [Theme details](docs/ink-mountains.md).
+
 **Emberwatch Knight** features an articulated armored knight patrolling a twilight castle terrace, raising a shield and practicing sword movements, with a flowing teal cape, torches, mist and embers. [Theme details](docs/emberwatch-knight.md).
 
 **Hollow Lantern** is an original Halloween manor scene with a floating cloth ghost, wing-beating bats, flickering jack-o-lanterns, drifting ground mist and autumn leaves. [Theme details](docs/hollow-lantern.md).
