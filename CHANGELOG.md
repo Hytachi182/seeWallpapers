@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+## 1.24.0 - 2027-01-01
+
+<!-- generated-release:start -->
+### Changes since v1.23.0
+
+Built-in catalogue: **85 wallpapers**.
+
+#### New wallpapers
+
+- **Neon Horizon** (`neon-horizon`): A retro synthwave drive into the sunset. A glowing neon grid rushes towards you between low-poly wireframe mountains, while the bands of a huge striped sun slide slowly down and stars twinkle above. Adjustable speed, palette, mountain height, glow and star density. Code-drawn, entirely offline.
+
+#### Development changes
+
+- feat: add Neon Horizon wallpaper
+
+[Full comparison](https://github.com/Hytachi182/seeWallpapers/compare/v1.23.0...v1.24.0)
+<!-- generated-release:end -->
+
 - **Neon Horizon** (`neon-horizon`): new animated synthwave landscape, with a neon grid rushing between low-poly wireframe mountains under a huge striped sun. Adjustable speed, palette, mountain height, glow and stars. Code-drawn, entirely offline.
 
 ## 1.23.0 - 2026-12-29
