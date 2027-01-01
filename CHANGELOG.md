@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Neon Horizon** (`neon-horizon`): new animated synthwave landscape, with a neon grid rushing between low-poly wireframe mountains under a huge striped sun. Adjustable speed, palette, mountain height, glow and stars. Code-drawn, entirely offline.
+
 ## 1.23.0 - 2026-12-29
 
 <!-- generated-release:start -->
