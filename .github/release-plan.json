@@ -1,14 +1,14 @@
 {
-  "version": "1.23.0",
-  "tag": "v1.23.0",
-  "base_tag": "v1.22.0",
+  "version": "1.24.0",
+  "tag": "v1.24.0",
+  "base_tag": "v1.23.0",
   "release_required": true,
-  "template_count": 84,
+  "template_count": 85,
   "added": [
-    "ink-mountains"
+    "neon-horizon"
   ],
   "updated": [],
   "removed": [],
-  "source_commit": "fdb3e3d207ae136bfe3873816411371c0cf85933",
-  "title": "Release seeWallpaper 1.23.0"
+  "source_commit": "1389f3e60f92a4050a9fe88e3dbf51c4ae4a79fe",
+  "title": "Release seeWallpaper 1.24.0"
 }
